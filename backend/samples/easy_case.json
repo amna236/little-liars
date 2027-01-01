@@ -1,0 +1,384 @@
+{
+  "SPOILER": "Contains the full solution.",
+  "difficulty": "easy",
+  "seed": 1,
+  "briefing": {
+    "case_id": "sample",
+    "title": "Murder in the Study",
+    "summary": "Manahil Ali was found dead in the study. The murder took place between 7:00 PM and 8:00 PM. 4 people were in the house.",
+    "victim": {
+      "id": "manahil",
+      "name": "Manahil Ali",
+      "description": "Owner of the house"
+    },
+    "suspects": [
+      {
+        "id": "abbas",
+        "name": "Abbas Khan",
+        "description": "A visiting novelist"
+      },
+      {
+        "id": "abdul",
+        "name": "Abdul Rafay",
+        "description": "The family doctor"
+      },
+      {
+        "id": "faraz",
+        "name": "Faraz Buttar",
+        "description": "The retired chauffeur"
+      },
+      {
+        "id": "amna",
+        "name": "Amna Imran",
+        "description": "A concert violinist"
+      }
+    ],
+    "rooms": [
+      {
+        "id": "study",
+        "name": "Study",
+        "description": ""
+      },
+      {
+        "id": "conservatory",
+        "name": "Conservatory",
+        "description": ""
+      },
+      {
+        "id": "library",
+        "name": "Library",
+        "description": ""
+      },
+      {
+        "id": "lounge",
+        "name": "Lounge",
+        "description": ""
+      },
+      {
+        "id": "cellar",
+        "name": "Cellar",
+        "description": ""
+      },
+      {
+        "id": "kitchen",
+        "name": "Kitchen",
+        "description": ""
+      }
+    ],
+    "doors": [
+      [
+        "study",
+        "conservatory"
+      ],
+      [
+        "study",
+        "library"
+      ],
+      [
+        "conservatory",
+        "library"
+      ],
+      [
+        "library",
+        "lounge"
+      ],
+      [
+        "lounge",
+        "cellar"
+      ],
+      [
+        "lounge",
+        "kitchen"
+      ],
+      [
+        "cellar",
+        "kitchen"
+      ]
+    ],
+    "times": [
+      {
+        "time": 1,
+        "label": "6:00 PM"
+      },
+      {
+        "time": 2,
+        "label": "6:30 PM"
+      },
+      {
+        "time": 3,
+        "label": "7:00 PM"
+      },
+      {
+        "time": 4,
+        "label": "7:30 PM"
+      },
+      {
+        "time": 5,
+        "label": "8:00 PM"
+      },
+      {
+        "time": 6,
+        "label": "8:30 PM"
+      }
+    ],
+    "murder_room_id": "study",
+    "murder_window": [
+      {
+        "time": 3,
+        "label": "7:00 PM"
+      },
+      {
+        "time": 4,
+        "label": "7:30 PM"
+      },
+      {
+        "time": 5,
+        "label": "8:00 PM"
+      }
+    ],
+    "weapons": [
+      {
+        "id": "poison",
+        "name": "Vial of poison",
+        "description": ""
+      },
+      {
+        "id": "knife",
+        "name": "Carving knife",
+        "description": ""
+      },
+      {
+        "id": "dagger",
+        "name": "Antique dagger",
+        "description": ""
+      },
+      {
+        "id": "candlestick",
+        "name": "Silver candlestick",
+        "description": ""
+      }
+    ],
+    "motives": [
+      {
+        "id": "money",
+        "name": "Unpaid debt to the victim",
+        "description": ""
+      },
+      {
+        "id": "inheritance",
+        "name": "Inheritance",
+        "description": ""
+      },
+      {
+        "id": "jealousy",
+        "name": "Jealousy",
+        "description": ""
+      },
+      {
+        "id": "blackmail",
+        "name": "Blackmail",
+        "description": ""
+      },
+      {
+        "id": "revenge",
+        "name": "Revenge",
+        "description": ""
+      }
+    ],
+    "house_rules": [
+      "Exactly one suspect is the killer, and they were alone with the victim at the murder.",
+      "Nobody entered the murder room again until the body was found.",
+      "Between two time points a person can stay put or go through one door.",
+      "Physical evidence is always true.",
+      "An innocent suspect may lie about their own whereabouts at one time point, to protect a secret. They never lie about anyone else.",
+      "The killer may lie about anything."
+    ]
+  },
+  "truth": {
+    "killer": "faraz",
+    "murder_time": 3,
+    "murder_weapon": "knife",
+    "killer_motive": "money",
+    "facts": [
+      "at(abbas,cellar,5)",
+      "at(abbas,kitchen,4)",
+      "at(abbas,library,1)",
+      "at(abbas,lounge,2)",
+      "at(abbas,lounge,3)",
+      "at(abbas,lounge,6)",
+      "at(abdul,conservatory,3)",
+      "at(abdul,conservatory,4)",
+      "at(abdul,conservatory,6)",
+      "at(abdul,library,2)",
+      "at(abdul,library,5)",
+      "at(abdul,study,1)",
+      "at(amna,cellar,5)",
+      "at(amna,cellar,6)",
+      "at(amna,library,1)",
+      "at(amna,library,2)",
+      "at(amna,lounge,3)",
+      "at(amna,lounge,4)",
+      "at(faraz,kitchen,6)",
+      "at(faraz,library,1)",
+      "at(faraz,library,2)",
+      "at(faraz,library,4)",
+      "at(faraz,lounge,5)",
+      "at(faraz,study,3)",
+      "at(manahil,study,1)",
+      "at(manahil,study,2)",
+      "at(manahil,study,3)",
+      "at(manahil,study,4)",
+      "at(manahil,study,5)",
+      "at(manahil,study,6)",
+      "gossip(abbas,abdul,jealousy)",
+      "gossip(abdul,abbas,money)",
+      "gossip(amna,abbas,money)",
+      "gossip(faraz,abbas,money)",
+      "has(abdul,poison,5)",
+      "has(amna,candlestick,6)",
+      "has(amna,knife,1)",
+      "has(faraz,knife,2)",
+      "has(faraz,knife,3)",
+      "killer(faraz)",
+      "liar(abdul)",
+      "motive(abdul,inheritance)",
+      "motive(faraz,money)",
+      "murder_time(3)",
+      "murder_weapon(knife)",
+      "secret(abbas,affair,4)",
+      "secret(abdul,theft,5)",
+      "secret(amna,gambling,2)",
+      "weapon_at(candlestick,cellar,1)",
+      "weapon_at(candlestick,cellar,2)",
+      "weapon_at(candlestick,cellar,3)",
+      "weapon_at(candlestick,cellar,4)",
+      "weapon_at(candlestick,cellar,5)",
+      "weapon_at(dagger,study,1)",
+      "weapon_at(dagger,study,2)",
+      "weapon_at(dagger,study,3)",
+      "weapon_at(dagger,study,4)",
+      "weapon_at(dagger,study,5)",
+      "weapon_at(dagger,study,6)",
+      "weapon_at(knife,study,4)",
+      "weapon_at(knife,study,5)",
+      "weapon_at(knife,study,6)",
+      "weapon_at(poison,library,1)",
+      "weapon_at(poison,library,2)",
+      "weapon_at(poison,library,3)",
+      "weapon_at(poison,library,4)",
+      "weapon_at(poison,library,6)"
+    ]
+  },
+  "evidence": [
+    {
+      "id": "E01",
+      "kind": "letter",
+      "fact": "motive(faraz,money)",
+      "room": "study",
+      "essential": true,
+      "discovered": false,
+      "destroyed": false
+    },
+    {
+      "id": "E02",
+      "kind": "cctv",
+      "fact": "at(abdul,conservatory,3)",
+      "room": "kitchen",
+      "essential": true,
+      "discovered": false,
+      "destroyed": false
+    },
+    {
+      "id": "E03",
+      "kind": "fingerprint",
+      "fact": "handled(faraz,knife)",
+      "room": "study",
+      "essential": false,
+      "discovered": false,
+      "destroyed": false
+    },
+    {
+      "id": "E04",
+      "kind": "forensics",
+      "fact": "murder_weapon(knife)",
+      "room": "study",
+      "essential": true,
+      "discovered": false,
+      "destroyed": false
+    },
+    {
+      "id": "E05",
+      "kind": "fingerprint",
+      "fact": "handled(amna,knife)",
+      "room": "study",
+      "essential": false,
+      "discovered": false,
+      "destroyed": false
+    },
+    {
+      "id": "E06",
+      "kind": "cctv",
+      "fact": "at(abdul,library,5)",
+      "room": "lounge",
+      "essential": false,
+      "discovered": false,
+      "destroyed": false
+    },
+    {
+      "id": "E07",
+      "kind": "letter",
+      "fact": "motive(abdul,inheritance)",
+      "room": "study",
+      "essential": false,
+      "discovered": false,
+      "destroyed": false
+    },
+    {
+      "id": "E08",
+      "kind": "sensor",
+      "fact": "headcount(lounge,3,2)",
+      "room": "library",
+      "essential": true,
+      "discovered": false,
+      "destroyed": false
+    },
+    {
+      "id": "E09",
+      "kind": "cctv",
+      "fact": "at(amna,lounge,3)",
+      "room": "conservatory",
+      "essential": false,
+      "discovered": false,
+      "destroyed": false
+    },
+    {
+      "id": "E10",
+      "kind": "coroner",
+      "fact": "murder_time(3)",
+      "room": "study",
+      "essential": true,
+      "discovered": false,
+      "destroyed": false
+    }
+  ],
+  "killer_first_plan": [
+    "claim_location(3,lounge)",
+    "deny_motive",
+    "disclose_weapon",
+    "blame(abbas)"
+  ],
+  "why_everyone_else_is_innocent": {
+    "abbas": [
+      "evidence E10: The murder happened at 7:00 PM.",
+      "amna: Abbas Khan was in the lounge at 7:00 PM."
+    ],
+    "abdul": [
+      "evidence E02: Abdul Rafay was in the conservatory at 7:00 PM.",
+      "evidence E10: The murder happened at 7:00 PM."
+    ],
+    "amna": [
+      "evidence E10: The murder happened at 7:00 PM.",
+      "abbas: Amna Imran was in the lounge at 7:00 PM."
+    ]
+  }
+}

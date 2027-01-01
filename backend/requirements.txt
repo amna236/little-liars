@@ -1,0 +1,11 @@
+clingo==5.8.3
+fastapi==0.168.5
+uvicorn==0.58.0
+pydantic==2.14.4
+cryptography>=44
+python-dotenv>=1.0
+kokoro-onnx==0.7.0
+# tests
+pytest==9.2.0
+pytest-xdist==3.9.0
+httpx==0.29.0

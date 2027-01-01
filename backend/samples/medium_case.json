@@ -1,0 +1,413 @@
+{
+  "SPOILER": "Contains the full solution.",
+  "difficulty": "medium",
+  "seed": 2,
+  "briefing": {
+    "case_id": "sample",
+    "title": "Murder in the Kitchen",
+    "summary": "Fatir Bin Irfan was found dead in the kitchen. The murder took place between 6:30 PM and 7:30 PM. 4 people were in the house.",
+    "victim": {
+      "id": "fatir",
+      "name": "Fatir Bin Irfan",
+      "description": "A wealthy art collector"
+    },
+    "suspects": [
+      {
+        "id": "abbas",
+        "name": "Abbas Khan",
+        "description": "A visiting novelist"
+      },
+      {
+        "id": "ahlam",
+        "name": "Ahlam Amjad",
+        "description": "The estate lawyer"
+      },
+      {
+        "id": "faraz",
+        "name": "Faraz Buttar",
+        "description": "The retired chauffeur"
+      },
+      {
+        "id": "ahmad",
+        "name": "Ahmad Aziz",
+        "description": "The family's chess tutor"
+      }
+    ],
+    "rooms": [
+      {
+        "id": "library",
+        "name": "Library",
+        "description": ""
+      },
+      {
+        "id": "lounge",
+        "name": "Lounge",
+        "description": ""
+      },
+      {
+        "id": "gallery",
+        "name": "Gallery",
+        "description": ""
+      },
+      {
+        "id": "study",
+        "name": "Study",
+        "description": ""
+      },
+      {
+        "id": "kitchen",
+        "name": "Kitchen",
+        "description": ""
+      },
+      {
+        "id": "conservatory",
+        "name": "Conservatory",
+        "description": ""
+      }
+    ],
+    "doors": [
+      [
+        "library",
+        "lounge"
+      ],
+      [
+        "lounge",
+        "gallery"
+      ],
+      [
+        "gallery",
+        "study"
+      ],
+      [
+        "study",
+        "kitchen"
+      ],
+      [
+        "kitchen",
+        "conservatory"
+      ],
+      [
+        "conservatory",
+        "library"
+      ],
+      [
+        "lounge",
+        "kitchen"
+      ]
+    ],
+    "times": [
+      {
+        "time": 1,
+        "label": "6:00 PM"
+      },
+      {
+        "time": 2,
+        "label": "6:30 PM"
+      },
+      {
+        "time": 3,
+        "label": "7:00 PM"
+      },
+      {
+        "time": 4,
+        "label": "7:30 PM"
+      },
+      {
+        "time": 5,
+        "label": "8:00 PM"
+      },
+      {
+        "time": 6,
+        "label": "8:30 PM"
+      },
+      {
+        "time": 7,
+        "label": "9:00 PM"
+      },
+      {
+        "time": 8,
+        "label": "9:30 PM"
+      }
+    ],
+    "murder_room_id": "kitchen",
+    "murder_window": [
+      {
+        "time": 2,
+        "label": "6:30 PM"
+      },
+      {
+        "time": 3,
+        "label": "7:00 PM"
+      },
+      {
+        "time": 4,
+        "label": "7:30 PM"
+      }
+    ],
+    "weapons": [
+      {
+        "id": "dagger",
+        "name": "Antique dagger",
+        "description": ""
+      },
+      {
+        "id": "candlestick",
+        "name": "Silver candlestick",
+        "description": ""
+      },
+      {
+        "id": "poison",
+        "name": "Vial of poison",
+        "description": ""
+      },
+      {
+        "id": "rope",
+        "name": "Curtain rope",
+        "description": ""
+      }
+    ],
+    "motives": [
+      {
+        "id": "revenge",
+        "name": "Revenge",
+        "description": ""
+      },
+      {
+        "id": "jealousy",
+        "name": "Jealousy",
+        "description": ""
+      },
+      {
+        "id": "money",
+        "name": "Unpaid debt to the victim",
+        "description": ""
+      },
+      {
+        "id": "blackmail",
+        "name": "Blackmail",
+        "description": ""
+      },
+      {
+        "id": "inheritance",
+        "name": "Inheritance",
+        "description": ""
+      }
+    ],
+    "house_rules": [
+      "Exactly one suspect is the killer, and they were alone with the victim at the murder.",
+      "Nobody entered the murder room again until the body was found.",
+      "Between two time points a person can stay put or go through one door.",
+      "Physical evidence is always true.",
+      "An innocent suspect may lie about their own whereabouts at one time point, to protect a secret. They never lie about anyone else.",
+      "The killer may lie about anything."
+    ]
+  },
+  "truth": {
+    "killer": "ahmad",
+    "murder_time": 3,
+    "murder_weapon": "candlestick",
+    "killer_motive": "inheritance",
+    "facts": [
+      "at(abbas,conservatory,5)",
+      "at(abbas,conservatory,8)",
+      "at(abbas,library,1)",
+      "at(abbas,library,2)",
+      "at(abbas,library,4)",
+      "at(abbas,library,6)",
+      "at(abbas,library,7)",
+      "at(abbas,lounge,3)",
+      "at(ahlam,conservatory,1)",
+      "at(ahlam,conservatory,2)",
+      "at(ahlam,conservatory,4)",
+      "at(ahlam,conservatory,5)",
+      "at(ahlam,conservatory,6)",
+      "at(ahlam,library,3)",
+      "at(ahlam,library,7)",
+      "at(ahlam,lounge,8)",
+      "at(ahmad,conservatory,2)",
+      "at(ahmad,kitchen,3)",
+      "at(ahmad,library,1)",
+      "at(ahmad,library,5)",
+      "at(ahmad,library,6)",
+      "at(ahmad,library,7)",
+      "at(ahmad,library,8)",
+      "at(ahmad,lounge,4)",
+      "at(faraz,conservatory,4)",
+      "at(faraz,library,1)",
+      "at(faraz,library,3)",
+      "at(faraz,library,5)",
+      "at(faraz,library,6)",
+      "at(faraz,library,7)",
+      "at(faraz,library,8)",
+      "at(faraz,lounge,2)",
+      "at(fatir,gallery,1)",
+      "at(fatir,kitchen,3)",
+      "at(fatir,kitchen,4)",
+      "at(fatir,kitchen,5)",
+      "at(fatir,kitchen,6)",
+      "at(fatir,kitchen,7)",
+      "at(fatir,kitchen,8)",
+      "at(fatir,study,2)",
+      "gossip(ahlam,abbas,revenge)",
+      "gossip(ahmad,abbas,revenge)",
+      "gossip(ahmad,ahlam,revenge)",
+      "gossip(faraz,abbas,jealousy)",
+      "has(abbas,dagger,4)",
+      "has(ahlam,candlestick,1)",
+      "has(ahmad,candlestick,2)",
+      "has(ahmad,candlestick,3)",
+      "has(faraz,dagger,1)",
+      "killer(ahmad)",
+      "liar(abbas)",
+      "liar(faraz)",
+      "motive(abbas,revenge)",
+      "motive(ahlam,jealousy)",
+      "motive(ahmad,inheritance)",
+      "murder_time(3)",
+      "murder_weapon(candlestick)",
+      "secret(abbas,affair,2)",
+      "secret(ahlam,theft,3)",
+      "secret(faraz,snooping,2)",
+      "weapon_at(candlestick,kitchen,4)",
+      "weapon_at(candlestick,kitchen,5)",
+      "weapon_at(candlestick,kitchen,6)",
+      "weapon_at(candlestick,kitchen,7)",
+      "weapon_at(candlestick,kitchen,8)",
+      "weapon_at(dagger,library,2)",
+      "weapon_at(dagger,library,3)",
+      "weapon_at(dagger,library,5)",
+      "weapon_at(dagger,library,6)",
+      "weapon_at(dagger,library,7)",
+      "weapon_at(dagger,library,8)",
+      "weapon_at(poison,library,1)",
+      "weapon_at(poison,library,2)",
+      "weapon_at(poison,library,3)",
+      "weapon_at(poison,library,4)",
+      "weapon_at(poison,library,5)",
+      "weapon_at(poison,library,6)",
+      "weapon_at(poison,library,7)",
+      "weapon_at(poison,library,8)",
+      "weapon_at(rope,library,1)",
+      "weapon_at(rope,library,2)",
+      "weapon_at(rope,library,3)",
+      "weapon_at(rope,library,4)",
+      "weapon_at(rope,library,5)",
+      "weapon_at(rope,library,6)",
+      "weapon_at(rope,library,7)",
+      "weapon_at(rope,library,8)"
+    ]
+  },
+  "evidence": [
+    {
+      "id": "E01",
+      "kind": "letter",
+      "fact": "motive(abbas,revenge)",
+      "room": "kitchen",
+      "essential": false,
+      "discovered": false,
+      "destroyed": false
+    },
+    {
+      "id": "E02",
+      "kind": "coroner",
+      "fact": "murder_time(3)",
+      "room": "kitchen",
+      "essential": true,
+      "discovered": false,
+      "destroyed": false
+    },
+    {
+      "id": "E03",
+      "kind": "sensor",
+      "fact": "headcount(library,3,2)",
+      "room": "gallery",
+      "essential": true,
+      "discovered": false,
+      "destroyed": false
+    },
+    {
+      "id": "E04",
+      "kind": "letter",
+      "fact": "motive(ahlam,jealousy)",
+      "room": "lounge",
+      "essential": false,
+      "discovered": false,
+      "destroyed": false
+    },
+    {
+      "id": "E05",
+      "kind": "cctv",
+      "fact": "at(abbas,library,2)",
+      "room": "lounge",
+      "essential": false,
+      "discovered": false,
+      "destroyed": false
+    },
+    {
+      "id": "E06",
+      "kind": "fingerprint",
+      "fact": "handled(ahmad,candlestick)",
+      "room": "study",
+      "essential": false,
+      "discovered": false,
+      "destroyed": false
+    },
+    {
+      "id": "E07",
+      "kind": "forensics",
+      "fact": "murder_weapon(candlestick)",
+      "room": "kitchen",
+      "essential": true,
+      "discovered": false,
+      "destroyed": false
+    },
+    {
+      "id": "E08",
+      "kind": "cctv",
+      "fact": "at(faraz,library,3)",
+      "room": "library",
+      "essential": true,
+      "discovered": false,
+      "destroyed": false
+    },
+    {
+      "id": "E09",
+      "kind": "fingerprint",
+      "fact": "handled(ahlam,candlestick)",
+      "room": "study",
+      "essential": false,
+      "discovered": false,
+      "destroyed": false
+    },
+    {
+      "id": "E10",
+      "kind": "letter",
+      "fact": "motive(ahmad,inheritance)",
+      "room": "study",
+      "essential": true,
+      "discovered": false,
+      "destroyed": false
+    }
+  ],
+  "killer_first_plan": [
+    "deny_motive",
+    "disclose_weapon",
+    "blame(abbas)",
+    "claim_location(3,library)"
+  ],
+  "why_everyone_else_is_innocent": {
+    "abbas": [
+      "evidence E02: The murder happened at 7:00 PM.",
+      "ahlam: Abbas Khan was in the conservatory at 8:00 PM.",
+      "ahlam: Faraz Buttar was in the conservatory at 7:30 PM.",
+      "ahlam: There were 2 people in the conservatory at 7:30 PM.",
+      "faraz: Ahlam Amjad was in the conservatory at 7:30 PM."
+    ],
+    "ahlam": [
+      "faraz: Ahlam Amjad was in the library at 7:00 PM."
+    ],
+    "faraz": [
+      "evidence E08: Faraz Buttar was in the library at 7:00 PM."
+    ]
+  }
+}

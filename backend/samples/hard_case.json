@@ -1,0 +1,454 @@
+{
+  "SPOILER": "Contains the full solution.",
+  "difficulty": "hard",
+  "seed": 3,
+  "briefing": {
+    "case_id": "sample",
+    "title": "Murder in the Gallery",
+    "summary": "Manahil Ali was found dead in the gallery. The murder took place between 7:00 PM and 8:00 PM. 5 people were in the house.",
+    "victim": {
+      "id": "manahil",
+      "name": "Manahil Ali",
+      "description": "A wealthy art collector"
+    },
+    "suspects": [
+      {
+        "id": "amna",
+        "name": "Amna Imran",
+        "description": "A concert violinist"
+      },
+      {
+        "id": "ahmad",
+        "name": "Ahmad Aziz",
+        "description": "The family's chess tutor"
+      },
+      {
+        "id": "abdul",
+        "name": "Abdul Rafay",
+        "description": "The family doctor"
+      },
+      {
+        "id": "ahlam",
+        "name": "Ahlam Amjad",
+        "description": "The estate lawyer"
+      },
+      {
+        "id": "hasnain",
+        "name": "Hasnain Imran",
+        "description": "The victim's business partner"
+      }
+    ],
+    "rooms": [
+      {
+        "id": "ballroom",
+        "name": "Ballroom",
+        "description": ""
+      },
+      {
+        "id": "conservatory",
+        "name": "Conservatory",
+        "description": ""
+      },
+      {
+        "id": "gallery",
+        "name": "Gallery",
+        "description": ""
+      },
+      {
+        "id": "kitchen",
+        "name": "Kitchen",
+        "description": ""
+      },
+      {
+        "id": "study",
+        "name": "Study",
+        "description": ""
+      },
+      {
+        "id": "lounge",
+        "name": "Lounge",
+        "description": ""
+      }
+    ],
+    "doors": [
+      [
+        "ballroom",
+        "conservatory"
+      ],
+      [
+        "ballroom",
+        "gallery"
+      ],
+      [
+        "conservatory",
+        "gallery"
+      ],
+      [
+        "gallery",
+        "kitchen"
+      ],
+      [
+        "kitchen",
+        "study"
+      ],
+      [
+        "kitchen",
+        "lounge"
+      ],
+      [
+        "study",
+        "lounge"
+      ]
+    ],
+    "times": [
+      {
+        "time": 1,
+        "label": "6:00 PM"
+      },
+      {
+        "time": 2,
+        "label": "6:30 PM"
+      },
+      {
+        "time": 3,
+        "label": "7:00 PM"
+      },
+      {
+        "time": 4,
+        "label": "7:30 PM"
+      },
+      {
+        "time": 5,
+        "label": "8:00 PM"
+      },
+      {
+        "time": 6,
+        "label": "8:30 PM"
+      },
+      {
+        "time": 7,
+        "label": "9:00 PM"
+      },
+      {
+        "time": 8,
+        "label": "9:30 PM"
+      },
+      {
+        "time": 9,
+        "label": "10:00 PM"
+      },
+      {
+        "time": 10,
+        "label": "10:30 PM"
+      }
+    ],
+    "murder_room_id": "gallery",
+    "murder_window": [
+      {
+        "time": 3,
+        "label": "7:00 PM"
+      },
+      {
+        "time": 4,
+        "label": "7:30 PM"
+      },
+      {
+        "time": 5,
+        "label": "8:00 PM"
+      }
+    ],
+    "weapons": [
+      {
+        "id": "candlestick",
+        "name": "Silver candlestick",
+        "description": ""
+      },
+      {
+        "id": "dagger",
+        "name": "Antique dagger",
+        "description": ""
+      },
+      {
+        "id": "poison",
+        "name": "Vial of poison",
+        "description": ""
+      },
+      {
+        "id": "rope",
+        "name": "Curtain rope",
+        "description": ""
+      }
+    ],
+    "motives": [
+      {
+        "id": "money",
+        "name": "Unpaid debt to the victim",
+        "description": ""
+      },
+      {
+        "id": "revenge",
+        "name": "Revenge",
+        "description": ""
+      },
+      {
+        "id": "blackmail",
+        "name": "Blackmail",
+        "description": ""
+      },
+      {
+        "id": "inheritance",
+        "name": "Inheritance",
+        "description": ""
+      },
+      {
+        "id": "jealousy",
+        "name": "Jealousy",
+        "description": ""
+      }
+    ],
+    "house_rules": [
+      "Exactly one suspect is the killer, and they were alone with the victim at the murder.",
+      "Nobody entered the murder room again until the body was found.",
+      "Between two time points a person can stay put or go through one door.",
+      "Physical evidence is always true.",
+      "An innocent suspect may lie about their own whereabouts at one time point, to protect a secret. They never lie about anyone else.",
+      "The killer may lie about anything."
+    ]
+  },
+  "truth": {
+    "killer": "amna",
+    "murder_time": 3,
+    "murder_weapon": "rope",
+    "killer_motive": "money",
+    "facts": [
+      "at(abdul,ballroom,1)",
+      "at(abdul,ballroom,10)",
+      "at(abdul,ballroom,4)",
+      "at(abdul,ballroom,5)",
+      "at(abdul,ballroom,6)",
+      "at(abdul,ballroom,7)",
+      "at(abdul,ballroom,9)",
+      "at(abdul,conservatory,3)",
+      "at(abdul,conservatory,8)",
+      "at(abdul,gallery,2)",
+      "at(ahlam,ballroom,1)",
+      "at(ahlam,ballroom,10)",
+      "at(ahlam,ballroom,4)",
+      "at(ahlam,ballroom,5)",
+      "at(ahlam,ballroom,9)",
+      "at(ahlam,conservatory,3)",
+      "at(ahlam,conservatory,6)",
+      "at(ahlam,conservatory,7)",
+      "at(ahlam,conservatory,8)",
+      "at(ahlam,gallery,2)",
+      "at(ahmad,ballroom,5)",
+      "at(ahmad,ballroom,6)",
+      "at(ahmad,ballroom,8)",
+      "at(ahmad,conservatory,10)",
+      "at(ahmad,conservatory,2)",
+      "at(ahmad,conservatory,3)",
+      "at(ahmad,conservatory,4)",
+      "at(ahmad,conservatory,7)",
+      "at(ahmad,conservatory,9)",
+      "at(ahmad,gallery,1)",
+      "at(amna,ballroom,2)",
+      "at(amna,ballroom,4)",
+      "at(amna,ballroom,5)",
+      "at(amna,ballroom,6)",
+      "at(amna,ballroom,7)",
+      "at(amna,conservatory,1)",
+      "at(amna,conservatory,10)",
+      "at(amna,conservatory,8)",
+      "at(amna,conservatory,9)",
+      "at(amna,gallery,3)",
+      "at(hasnain,kitchen,3)",
+      "at(hasnain,kitchen,7)",
+      "at(hasnain,lounge,4)",
+      "at(hasnain,lounge,5)",
+      "at(hasnain,lounge,6)",
+      "at(hasnain,lounge,8)",
+      "at(hasnain,study,1)",
+      "at(hasnain,study,10)",
+      "at(hasnain,study,2)",
+      "at(hasnain,study,9)",
+      "at(manahil,gallery,1)",
+      "at(manahil,gallery,10)",
+      "at(manahil,gallery,3)",
+      "at(manahil,gallery,4)",
+      "at(manahil,gallery,5)",
+      "at(manahil,gallery,6)",
+      "at(manahil,gallery,7)",
+      "at(manahil,gallery,8)",
+      "at(manahil,gallery,9)",
+      "at(manahil,kitchen,2)",
+      "gossip(abdul,amna,blackmail)",
+      "gossip(ahlam,amna,blackmail)",
+      "gossip(ahmad,amna,inheritance)",
+      "gossip(hasnain,amna,inheritance)",
+      "has(abdul,candlestick,1)",
+      "has(ahlam,rope,1)",
+      "has(amna,rope,2)",
+      "has(amna,rope,3)",
+      "has(hasnain,poison,4)",
+      "killer(amna)",
+      "liar(ahlam)",
+      "liar(ahmad)",
+      "liar(hasnain)",
+      "motive(ahlam,blackmail)",
+      "motive(ahmad,revenge)",
+      "motive(amna,money)",
+      "murder_time(3)",
+      "murder_weapon(rope)",
+      "secret(abdul,theft,3)",
+      "secret(ahlam,snooping,6)",
+      "secret(ahmad,affair,2)",
+      "secret(hasnain,gambling,3)",
+      "weapon_at(candlestick,ballroom,10)",
+      "weapon_at(candlestick,ballroom,2)",
+      "weapon_at(candlestick,ballroom,3)",
+      "weapon_at(candlestick,ballroom,4)",
+      "weapon_at(candlestick,ballroom,5)",
+      "weapon_at(candlestick,ballroom,6)",
+      "weapon_at(candlestick,ballroom,7)",
+      "weapon_at(candlestick,ballroom,8)",
+      "weapon_at(candlestick,ballroom,9)",
+      "weapon_at(dagger,study,1)",
+      "weapon_at(dagger,study,10)",
+      "weapon_at(dagger,study,2)",
+      "weapon_at(dagger,study,3)",
+      "weapon_at(dagger,study,4)",
+      "weapon_at(dagger,study,5)",
+      "weapon_at(dagger,study,6)",
+      "weapon_at(dagger,study,7)",
+      "weapon_at(dagger,study,8)",
+      "weapon_at(dagger,study,9)",
+      "weapon_at(poison,lounge,1)",
+      "weapon_at(poison,lounge,10)",
+      "weapon_at(poison,lounge,2)",
+      "weapon_at(poison,lounge,3)",
+      "weapon_at(poison,lounge,5)",
+      "weapon_at(poison,lounge,6)",
+      "weapon_at(poison,lounge,7)",
+      "weapon_at(poison,lounge,8)",
+      "weapon_at(poison,lounge,9)",
+      "weapon_at(rope,gallery,10)",
+      "weapon_at(rope,gallery,4)",
+      "weapon_at(rope,gallery,5)",
+      "weapon_at(rope,gallery,6)",
+      "weapon_at(rope,gallery,7)",
+      "weapon_at(rope,gallery,8)",
+      "weapon_at(rope,gallery,9)"
+    ]
+  },
+  "evidence": [
+    {
+      "id": "E01",
+      "kind": "letter",
+      "fact": "motive(ahmad,revenge)",
+      "room": "conservatory",
+      "essential": false,
+      "discovered": false,
+      "destroyed": false
+    },
+    {
+      "id": "E02",
+      "kind": "forensics",
+      "fact": "murder_weapon(rope)",
+      "room": "gallery",
+      "essential": true,
+      "discovered": false,
+      "destroyed": false
+    },
+    {
+      "id": "E03",
+      "kind": "fingerprint",
+      "fact": "handled(ahlam,rope)",
+      "room": "lounge",
+      "essential": false,
+      "discovered": false,
+      "destroyed": false
+    },
+    {
+      "id": "E04",
+      "kind": "cctv",
+      "fact": "at(hasnain,kitchen,3)",
+      "room": "ballroom",
+      "essential": false,
+      "discovered": false,
+      "destroyed": false
+    },
+    {
+      "id": "E05",
+      "kind": "sensor",
+      "fact": "headcount(ballroom,3,0)",
+      "room": "lounge",
+      "essential": true,
+      "discovered": false,
+      "destroyed": false
+    },
+    {
+      "id": "E06",
+      "kind": "letter",
+      "fact": "motive(amna,money)",
+      "room": "kitchen",
+      "essential": true,
+      "discovered": false,
+      "destroyed": false
+    },
+    {
+      "id": "E07",
+      "kind": "letter",
+      "fact": "motive(ahlam,blackmail)",
+      "room": "ballroom",
+      "essential": false,
+      "discovered": false,
+      "destroyed": false
+    },
+    {
+      "id": "E08",
+      "kind": "coroner",
+      "fact": "murder_time(3)",
+      "room": "gallery",
+      "essential": true,
+      "discovered": false,
+      "destroyed": false
+    },
+    {
+      "id": "E09",
+      "kind": "fingerprint",
+      "fact": "handled(amna,rope)",
+      "room": "ballroom",
+      "essential": false,
+      "discovered": false,
+      "destroyed": false
+    }
+  ],
+  "killer_first_plan": [
+    "deny_weapon",
+    "deny_motive",
+    "claim_location(3,ballroom)"
+  ],
+  "why_everyone_else_is_innocent": {
+    "ahmad": [
+      "evidence E08: The murder happened at 7:00 PM.",
+      "ahlam: Ahmad Aziz was in the conservatory at 7:00 PM."
+    ],
+    "abdul": [
+      "evidence E08: The murder happened at 7:00 PM.",
+      "ahmad: Abdul Rafay was in the conservatory at 7:00 PM."
+    ],
+    "ahlam": [
+      "evidence E08: The murder happened at 7:00 PM.",
+      "ahmad: Ahlam Amjad was in the conservatory at 7:00 PM."
+    ],
+    "hasnain": [
+      "evidence E05: There was nobody in the ballroom at 7:00 PM.",
+      "evidence E08: The murder happened at 7:00 PM.",
+      "ahmad: Abdul Rafay was in the conservatory at 7:00 PM.",
+      "ahmad: Ahlam Amjad was in the conservatory at 7:00 PM.",
+      "ahmad: There were 3 people in the conservatory at 7:00 PM.",
+      "abdul: Amna Imran was in the ballroom at 7:30 PM.",
+      "ahlam: Ahmad Aziz was in the conservatory at 7:00 PM."
+    ]
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "generation": {
+    "requested": 100,
+    "generated": 100,
+    "unique": 100
+  },
+  "spread": {
+    "killer": {
+      "0": 20,
+      "1": 18,
+      "2": 30,
+      "3": 27,
+      "4": 5
+    },
+    "time": {
+      "3": 17,
+      "4": 40,
+      "5": 13,
+      "6": 17,
+      "7": 11,
+      "8": 2
+    },
+    "room": {
+      "ballroom": 11,
+      "cellar": 10,
+      "conservatory": 16,
+      "gallery": 9,
+      "kitchen": 11,
+      "library": 15,
+      "lounge": 16,
+      "study": 12
+    }
+  },
+  "playthroughs": {
+    "played": 24,
+    "solved_and_proven": 24,
+    "best_explanation_right_before_confronting": 24,
+    "killer_confessed": 23,
+    "without_contradictions": 0,
+    "responses": {
+      "admit": 57,
+      "repair": 23,
+      "deflect": 19
+    }
+  },
+  "generation_time": {
+    "easy": {
+      "n": 10,
+      "mean_ms": 162,
+      "p95_ms": 242,
+      "max_ms": 309
+    },
+    "medium": {
+      "n": 10,
+      "mean_ms": 335,
+      "p95_ms": 500,
+      "max_ms": 936
+    },
+    "hard": {
+      "n": 10,
+      "mean_ms": 623,
+      "p95_ms": 943,
+      "max_ms": 1108
+    }
+  },
+  "request_time": {
+    "accuse": {
+      "n": 3,
+      "mean_ms": 65,
+      "p95_ms": 70,
+      "max_ms": 89
+    },
+    "briefing": {
+      "n": 3,
+      "mean_ms": 10,
+      "p95_ms": 9,
+      "max_ms": 13
+    },
+    "confront": {
+      "n": 14,
+      "mean_ms": 227,
+      "p95_ms": 663,
+      "max_ms": 918
+    },
+    "contradictions": {
+      "n": 20,
+      "mean_ms": 6,
+      "p95_ms": 9,
+      "max_ms": 10
+    },
+    "deductions": {
+      "n": 6,
+      "mean_ms": 136,
+      "p95_ms": 152,
+      "max_ms": 194
+    },
+    "evidence": {
+      "n": 3,
+      "mean_ms": 9,
+      "p95_ms": 11,
+      "max_ms": 11
+    },
+    "interrogate": {
+      "n": 293,
+      "mean_ms": 29,
+      "p95_ms": 84,
+      "max_ms": 334
+    },
+    "search": {
+      "n": 18,
+      "mean_ms": 188,
+      "p95_ms": 667,
+      "max_ms": 689
+    },
+    "testimonies": {
+      "n": 39,
+      "mean_ms": 10,
+      "p95_ms": 15,
+      "max_ms": 16
+    }
+  }
+}
